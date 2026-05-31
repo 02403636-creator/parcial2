@@ -1,0 +1,107 @@
+*{
+	padding:0 ;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body{
+	background: #141414;
+	color: white;
+	font-family: inter;
+	field-sizing: 1.2rem;
+
+}
+
+menu img{
+
+	width: 10%;
+}
+menu{
+	padding: 15px;
+}
+
+
+main .contenedor{
+	width: 80%;
+	margin: 0 auto;
+
+
+}
+main .bienvenida{
+	padding: 10px;
+	text-align: center;
+}
+
+main .perfiles{
+	padding: 15px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+}
+main .perfiles .perfil .foto{
+	width: 150px;
+	height: 150px;
+	background: lavender;
+	margin: 10px 0;
+	border: 5px solid #323232;
+}
+
+main .perfil .foto:hover{
+	border: 5px solid white;
+	transition: 0.5s;
+}
+main .perfiles .nombre{
+	text-align: center;
+}
+main .boton{
+	text-align: center;
+	margin: 20px 10px;
+	
+
+}
+
+main .boton a{
+	color: #7d7d7d;
+	text-decoration: none;
+	border: 2px solid #7d7d7d;
+	padding: 5px 40px;
+	display: inline-block;
+
+}
+main .boton a:hover{
+	color: white;
+border: 2px solid white;
+transition: 0.5s;
+}
+footer{
+	text-align: center;
+    padding: 30px;
+
+}
+main .perfiles .perfil .foto img {
+    width: 100%;       /* Ocupa el 100% del ancho de la caja padre (.foto) */
+    height: 100%;      /* Ocupa el 100% del alto de la caja padre (.foto) */
+    object-fit: cover; /* Esto evita que la imagen se deforme y la recorta para llenar el cuadrado */
+    display: block;    /* Elimina espacios extra debajo de la imagen */
+}
+
+.btn-volver {
+    display: inline-block;
+    padding: 5px 10px;
+    text-align: center;
+    text-decoration: none;
+    /* Cambia el color del borde a rosa (puedes usar un código hex como #ff69b4) */
+    border: 2px solid #ff69b4; 
+    /* Agrega esta línea si quieres que el fondo también sea rosa */
+    background-color: #ff69b4; 
+    /* Opcional: cambia el color del texto a blanco para que resalte más */
+    color: white; 
+    border-radius: 5px;
+}
+
+.btn-volver:hover {
+    background-color: #ff1493; /* Un rosa un poco más oscuro al pasar el mouse */
+    border-color: #ff1493;
+}
+
+

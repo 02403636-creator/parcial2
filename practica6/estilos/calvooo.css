@@ -1,0 +1,58 @@
+body{background: url(../img/fondo.png),hotpink;
+font-family: verdana;
+}
+
+div{
+	background: lightpink;
+	width: 70%;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 20px;
+	border: 1px solid hotpink;
+}
+
+
+/*centrar titulo y justificar parrafos en cajaprincipal*/
+
+
+.cajaprincipal h2{
+	text-align: center;
+}
+
+
+.cajaprincipal p{
+
+	text-align: justify;
+}
+/*centrar todo el texto de caja final*/
+
+.cajafinal h3{
+	text-align: center;
+}
+.cajafinal p{
+	text-align: center;
+
+}
+
+div:hover{
+	background: lightpink;
+	color: white;
+}
+
+/* Para centrarlo dentro de su contenedor padre */
+.contenedor-boton {
+    text-align: center; /* Centra el contenido horizontalmente */
+    padding: 10px;      /* Espacio alrededor */
+}
+
+/* Para hacerlo más pequeño */
+.btn-volver {
+    display: inline-block; /* Permite controlar el tamaño */
+    width: 100px;          /* Ajusta el ancho a tu gusto */
+    padding: 5px 10px;     /* Ajusta el relleno interno para hacerlo más compacto */
+    text-align: center;    /* Centra el texto dentro del botón */
+    text-decoration: none; /* Quita el subrayado si es un enlace */
+    /* Añade un borde o fondo si es necesario */
+    border: 1px solid #000;
+    border-radius: 5px;
+}
